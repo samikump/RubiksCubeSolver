@@ -9,7 +9,7 @@ Designed with a clean **MVC-inspired architecture**, it uses **JavaFX** for a vi
 ### ✨ Key Features
 *   **3D interactive cube**: Click stickers to edit the cube to a state in which you are stuck.
 *   **2D mini-map**: View each side of the cube on a simple, 2D mini-map.
-*   **Kociemba notation**: Generates and displays standard Kociemba algorithms for near-optimal solutions.
+*   **Kociemba notation**: Generates and displays standard Kociemba algorithms for nearly optimal solutions.
 *   **Background Python Solver**: Calculate solution paths in the background without freezing the UI.
 
 ### 🛠️ Tech Stack & Architecture
