@@ -24,4 +24,4 @@ Designed with a clean **MVC-inspired architecture**, it uses **JavaFX** for a vi
 *   Run the `Launcher` class to start the solver.
 
 TODO: Add support for 4x4x4 and 5x5x5 cubes \
-TODO: Upgrade from almost optimal (Kociemba) to optimal solutions
+TODO: Make the solver give optimal instead of almost optimal (Kociemba) solutions
