@@ -4,7 +4,7 @@
 ### 📖 Project Overview
 Can't solve your Rubik's Cube? No problem! This **Java-based desktop application** solves it for you!  
 This solver app combines a **3D interactive cube** and a **2D mini-map** with a **background Kociemba solver**.  
-Designed with a clean **MVC-inspired architecture**, it uses **JavaFX** for a vibrant UI and **Python** for the background solver.
+Built with an **MVC-inspired architecture**, it pairs a vibrant **JavaFX** UI with a **Python** background solver.
 
 ### ✨ Key Features
 *   **3D interactive cube**: Click stickers to edit the cube to a state in which you are stuck.
